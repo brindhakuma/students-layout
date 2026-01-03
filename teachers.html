@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h2 style="background-color: blue;color: white;text-align: center;padding: 7px;">Comprehensive Student Management System</h2>
+    <header>
+        <div class="logo">
+            <img src="images/Screenshot 2025-12-29 104629.png">
+        </div>
+        <div class="list">
+            <ul>
+               <li class="high"><a href="home.html">Home</a></li>
+                <li class="high"><a href="dashboard.html"> Dashboard</a></li>
+                <li><a href="course.html"> Contact</a></li>
+                <li><a href="session.html"> About us</a></li>
+                <!-- <li><a href="event.html"> Events</a></li>
+                <li><a href="contact.html"> Contact Us</a></li>
+                <li><a href="about.html"> About Us</a></li> -->
+            </ul>
+        </div>
+
+        <div class="icons">
+            <div>
+                <img src="images/icons8-notification-20.png">
+            </div>
+            <div>
+                <img src="images/icons8-online-support-20.png">
+            </div>
+        </div>
+
+        <div class="profiletwo">
+
+              <div>
+                <p>Admin</p>
+              </div>
+              <div class="down">
+                <img src="images/icons8-sort-down-20.png">
+              </div>
+        </div>
+    </header>
+
+    <section class="hello">
+    <div class="extract">
+        <div class="me">
+            <h2>Edu Track</h2><br>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li><br><br>
+                <li> <a href="teachers.html">Teachers</a></li><br><br>
+                <li> <a href="session.html"> Students</a></li><br><br>
+                <li> <a href="attendance.html"> Courses</a></li><br><br>
+                <li> <a href="assignment.html"> Exam & Grades</a></li><br><br>
+                <li> <a href="finance.html">Attendance</a></li><br><br>
+                <li><a href="exam.html">Assignments</a></li><br><br>
+                <li>Reports</li><br><br>
+                <li>Settings</li>
+            </ul>
+        </div>
+        <div class="them">
+            <img src="images/Screenshot_2025-12-29_105903-removebg-preview.png">
+            <div class="no">
+            <p>Mikejohn</p>
+            <p style="color: gray;font-weight: 550;">Mike@gmail.com</p></div>
+        </div><br><br>
+        <div class="feelone">
+            <button>Logout</button>
+        </div>
+    </div>
+
+    <div class="intract">
+        
+            <div class="use">
+    <div class="infotwo">
+        <input type="search" placeholder="Events information">
+    </div>
+    <div class="searchicon">
+        <img src="images/icons8-search-20 (1).png">
+    </div>
+</div>
+
+<div class="topper"> 
+<div class="paperone">
+    <h3>Total Students</h3>
+    <p>1,250</p>
+    <p>Active Students</p>
+</div>
+
+<div class="paperone">
+    <h3>Total Students</h3>
+    <p>1,250</p>
+    <p>Active Students</p>
+</div>
+
+<div class="paperone">
+    <h3>Total Students</h3>
+    <p>1,250</p>
+    <p>Active Students</p>
+</div>
+</div>
+
+<div class="error">
+<div>
+    <img src="images/Screenshot 2026-01-02 181419.png">
+</div>
+<div>
+    <img src="images/Screenshot 2026-01-02 181427.png">
+</div>
+</div>
+
+
+<div class="errorone">
+<div>
+    <img src="images/Screenshot 2026-01-02 181438.png">
+</div>
+
+</div>
+
+
+    </div>
+    </section>
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer>
+    <div class="footing">
+    <div  class="track">
+        <img src="images/Screenshot 2025-12-29 104629.png">
+    </div>
+    <div>
+        <h3>EduManage</h3>
+        <p>Modern Student Management System for<br>educational institutions</p>
+    </div>
+    <div>
+        <ul>
+            <li>Home</li><br>
+            <li>Dashboard</li>
+            <li>Contact</li>
+            <li>About Us</li>
+            <li>Event</li>
+        </ul>
+    </div>
+    <div>
+        <ul>
+            <li>Support</li><br>
+            <li>Help Center</li>
+            <li>FAQ</li>
+            <li>Status</li>
+        </ul>
+    </div>
+    <div class="all">
+        <p>Follow Us On:</p>
+        <div>
+            <img src="images/icons8-google-20.png">
+            <img src="images/icons8-youtube-20.png">
+            <img src="images/icons8-facebook-20.png">
+            <img src="images/icons8-youtube-20.png">
+        </div>
+    </div>
+    </div>
+    <div class="her">
+    <hr style="border: 2px dotted white;">
+    <p style="font-size:larger;font-weight: 550;">&copy 2025 EduManage.All rights reserved</p>
+    </div>
+</footer>
+<script>
+  const sight = document.querySelectorAll(".high");
+
+sight.forEach(task => {
+    task.addEventListener("click", () => {
+
+        // remove active from all
+        sight.forEach(i => i.classList.remove("active"));
+
+        // add active to clicked one
+        task.classList.add("active");
+    });
+});
+
+</script>
+</body>
+</html>
